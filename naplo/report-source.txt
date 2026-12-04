@@ -621,3 +621,21 @@ PROBE: 2026-12-04 22:13 UTC | nemzetisport report content
     /labdarugo-nb-i/2026/11/luka-kulenovic-golzapor-vagy-szoros-egy-nulla-is-lehet-ebbol
     /labdarugo-nb-i/2026/11/potyogtak-a-golok-a-puskas-akademia-ketgolos-hatranybol-mentett-pontot-pakso
     /labdarugo-nb-i/2026/11/szeptember-19-e-utan-nyert-ujra-bajnoki-merkozest-a-honvedot-legyozo-vasas
+
+======================================================================
+PROBE: 2026-12-04 22:15 UTC | nemzetisport report content
+  sitemapindex: HTTP 200, 306 maps
+  maps matching 202611: 12
+    https://www.nemzetisport.hu/202607_sitemap.xml
+    https://www.nemzetisport.hu/202608_sitemap.xml
+    https://www.nemzetisport.hu/202609_sitemap.xml
+    https://www.nemzetisport.hu/202610_sitemap.xml
+    https://www.nemzetisport.hu/202611_sitemap.xml
+    https://www.nemzetisport.hu/202612_sitemap.xml
+  since 2026-11-27: 34 urls (of 173)
+  of these, report-like: 4
+  labdarugo-nb-i articles in 2026/11: 4
+    /labdarugo-nb-i/2026/11/ketgolos-hatranybol-forditva-kasszirozott-harom-pontot-az-ujpest-az-mtk-vend
+    /labdarugo-nb-i/2026/11/lenny-joseph-idenybeli-elso-nb-i-es-golja-harom-pontot-ert-az-ftc-nek-a-zte-
+    /labdarugo-nb-i/2026/11/potyogtak-a-golok-a-puskas-akademia-ketgolos-hatranybol-mentett-pontot-pakso
+    /labdarugo-nb-i/2026/11/szeptember-19-e-utan-nyert-ujra-bajnoki-merkozest-a-honvedot-legyozo-vasas
