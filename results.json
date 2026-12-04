@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T19:16:46Z",
+"updated": "2026-12-04T01:08:43Z",
 "schedule": {
 "1": [
 [
@@ -395,26 +395,26 @@
 [
 "Bazsa",
 "Csongi",
-null,
-null
+12.38,
+11.25
 ],
 [
 "Katyul",
 "Bence",
-null,
-null
+12,
+10
 ],
 [
 "Csendi",
 "Sámsi",
-null,
-null
+12.75,
+10
 ],
 [
 "Vince",
 "Ádám",
-null,
-null
+10,
+11.25
 ]
 ],
 "17": [
@@ -860,5 +860,7 @@ null
 ]
 ]
 },
-"provisional": []
+"provisional": [
+16
+]
 }
