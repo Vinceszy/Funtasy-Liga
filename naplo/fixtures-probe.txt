@@ -22,3 +22,8 @@ PROBE: 2026-11-03 11:23 UTC | NB I round 13 programme
 PROBE: 2026-11-25 23:39 UTC | NB I round 15 programme
   https://nb1.hu/hir/nb1-2026-2027-idei-fordulok-derbi-idopontok-magyar-kupa-4-fordulo/  HTTP 200, 1 mentions of round 15
   https://www.csakfoci.hu/magyar-foci/nb-i-megvan-mikor-es-hova-mehetunk-meg-meccsre-2026-ban-a-teljes-menetrend  HTTP 200, 1 mentions of round 15
+
+======================================================================
+PROBE: 2026-12-04 22:13 UTC | NB I round 16 programme
+  https://nb1.hu/hir/nb1-2026-2027-idei-fordulok-derbi-idopontok-magyar-kupa-4-fordulo/  HTTP 200, 2 mentions of round 16
+  https://www.csakfoci.hu/magyar-foci/nb-i-megvan-mikor-es-hova-mehetunk-meg-meccsre-2026-ban-a-teljes-menetrend  HTTP 200, 1 mentions of round 16
