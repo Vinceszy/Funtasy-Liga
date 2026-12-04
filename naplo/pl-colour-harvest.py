@@ -133,6 +133,28 @@ def main():
                 count += 1
         out("  fotmob %s: %d PL matches" % (d, count))
 
+    # What an earlier run wrote is the fallback: when FotMob refuses (it has
+    # answered 401), a match keeps the block it already had, and a new one
+    # still gets its kick-off from the FPL side - an empty run must never
+    # wipe a filled table.
+    path = os.path.join(HERE, "pl-colour-%s.json" % EVENT)
+    old = {}
+    if os.path.exists(path):
+        try:
+            with open(path, encoding="utf-8") as f:
+                old = json.load(f)
+        except Exception:                                    # noqa: BLE001
+            old = {}
+    old_matches = old.get("matches") or {}
+
+    def fallback(name, f):
+        prev = old_matches.get(name)
+        if prev:
+            return prev
+        return {"kickoff": f.get("kickoff_time"), "fotmob": None, "goals": [],
+                "var": [], "big_chances_missed": [], "saves_by_keeper": {},
+                "shots": 0}
+
     result = {}
     missing = []
     for f in fx:
@@ -147,10 +169,12 @@ def main():
             # without it an outdated abbreviation table would silently drop
             # a match.
             missing.append("%s - %s (key: %s / %s)" % (h, v, club_key(h), club_key(v)))
+            result["%s - %s" % (h, v)] = fallback("%s - %s" % (h, v), f)
             continue
         c, j = js("https://www.fotmob.com/api/data/matchDetails?matchId=" + mid)
         if not j:
             missing.append("%s - %s (matchDetails HTTP %s)" % (h, v, c))
+            result["%s - %s" % (h, v)] = fallback("%s - %s" % (h, v), f)
             continue
         content = j.get("content") or {}
         ev = ((content.get("matchFacts") or {}).get("events") or {}).get("events") or []
@@ -207,7 +231,7 @@ def main():
         }
 
     out("")
-    out("  matches processed: %d / %d" % (len(result), len(fx)))
+    out("  matches processed: %d / %d" % (len(result) - len(missing), len(fx)))
     if missing:
         out("  COULD NOT BE MATCHED (%d):" % len(missing))
         for x in missing:
@@ -236,14 +260,6 @@ def main():
     # The round's table also holds rows entered BY HAND (a manager's statement
     # told to us) - the harvest must not overwrite them. What the machine
     # knows is refreshed; the rest stays.
-    path = os.path.join(HERE, "pl-colour-%s.json" % EVENT)
-    old = {}
-    if os.path.exists(path):
-        try:
-            with open(path, encoding="utf-8") as f:
-                old = json.load(f)
-        except Exception:                                    # noqa: BLE001
-            old = {}
     old.update({"event": EVENT, "round": int(EVENT), "league": "pl",
                 "created": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                 "matches": result})
