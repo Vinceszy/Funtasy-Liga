@@ -1,0 +1,18 @@
+NB I, round 16 (3-6 December 2026) - the real pairings
+Pairings only; kick-off times are not needed.
+
+Source 1 (nb1.hu, the MLSZ autumn schedule, read by naplo/fixtures-probe.py):
+  DVSC - Kisvárda
+  Újpest - Paks
+  Nyíregyháza - MTK
+  ZTE - ETO
+  Puskás Akadémia - Vasas
+  Honvéd - Ferencváros
+
+Source 2 (csakfoci.hu, the full 2026 programme, same probe run): the same six
+pairings, all six agree. Saturday: the first three; Sunday: the last three.
+
+The fantasy round also holds Ferencváros - Honvéd, played on Wednesday
+3 December (1-0): a match carried over from earlier in the autumn, which the
+fantasy API files under round 16 (meccsek.json). Honvéd plays twice in the
+round, both times against Ferencváros.

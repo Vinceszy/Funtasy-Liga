@@ -1,0 +1,368 @@
+{
+ "round": 15,
+ "league": "nb1",
+ "source": "nemzetisport.hu meccsbeszamolok (naplo/nso-content-probe.py, futasi naplo)",
+ "matches": {
+  "ETO 2-2 DVSC": {
+   "venue": "Győr, ETO Stadion",
+   "attendance": 4792,
+   "referee": "Karakó Ferenc",
+   "goals": [
+    {
+     "minute": 33,
+     "player": "Kulenovic",
+     "team": "ETO"
+    },
+    {
+     "minute": 39,
+     "player": "Dzsudzsák",
+     "team": "DVSC",
+     "manner": "11-es"
+    },
+    {
+     "minute": 54,
+     "player": "Kocsis D.",
+     "team": "DVSC"
+    },
+    {
+     "minute": 81,
+     "player": "Kulenovic",
+     "team": "ETO"
+    }
+   ],
+   "sent_off": []
+  },
+  "VASAS 2-1 HONVÉD": {
+   "venue": "Budapest, Illovszky Rudolf Stadion",
+   "attendance": 2918,
+   "referee": "Káprály Mihály",
+   "goals": [
+    {
+     "minute": 11,
+     "player": "Marí",
+     "team": "HONVÉD"
+    },
+    {
+     "minute": 62,
+     "player": "Hidi M. S.",
+     "team": "VASAS"
+    },
+    {
+     "minute": 85,
+     "player": "Radó",
+     "team": "VASAS"
+    }
+   ],
+   "sent_off": []
+  },
+  "MTK 2-3 ÚJPEST": {
+   "venue": "Budapest, Új Hidegkuti Nándor Stadion",
+   "attendance": 3011,
+   "referee": "Antal Péter",
+   "goals": [
+    {
+     "minute": 28,
+     "player": "Nyers",
+     "team": "MTK"
+    },
+    {
+     "minute": 34,
+     "player": "Kata",
+     "team": "MTK"
+    },
+    {
+     "minute": 41,
+     "player": "Matko",
+     "team": "ÚJPEST"
+    },
+    {
+     "minute": 63,
+     "player": "Amenyido",
+     "team": "ÚJPEST"
+    },
+    {
+     "minute": 83,
+     "player": "Matko",
+     "team": "ÚJPEST"
+    }
+   ],
+   "sent_off": []
+  },
+  "VÁRDA 3-2 NYÍREGY": {
+   "venue": "Kisvárda, Várkerti Stadion",
+   "attendance": 1446,
+   "referee": "Zierkelbach",
+   "goals": [
+    {
+     "minute": 7,
+     "player": "Zikovic",
+     "team": "NYÍREGY"
+    },
+    {
+     "minute": 52,
+     "player": "Soltész D.",
+     "team": "VÁRDA"
+    },
+    {
+     "minute": 81,
+     "player": "Babják",
+     "team": "VÁRDA"
+    },
+    {
+     "minute": 88,
+     "player": "Kvasina",
+     "team": "NYÍREGY"
+    },
+    {
+     "minute": "90+3",
+     "player": "Novothny",
+     "team": "VÁRDA"
+    }
+   ],
+   "sent_off": [
+    {
+     "minute": 55,
+     "player": "Manner",
+     "team": "NYÍREGY"
+    }
+   ]
+  },
+  "FTC 1-0 ZTE": {
+   "venue": "Budapest, Groupama Aréna",
+   "attendance": 6311,
+   "referee": "Rúsz Márton",
+   "goals": [
+    {
+     "minute": 57,
+     "player": "Joseph",
+     "team": "FTC"
+    }
+   ],
+   "sent_off": []
+  },
+  "PAKS 3-3 PAFC": {
+   "venue": "Paks, Fehérvári úti stadion",
+   "attendance": 2217,
+   "referee": "Derdák Marcell",
+   "goals": [
+    {
+     "minute": 12,
+     "player": "Silye",
+     "team": "PAKS"
+    },
+    {
+     "minute": 43,
+     "player": "Nagy Zs.",
+     "team": "PAFC"
+    },
+    {
+     "minute": "45+1",
+     "player": "Szalai J.",
+     "team": "PAKS"
+    },
+    {
+     "minute": 60,
+     "player": "Szalai J.",
+     "team": "PAKS"
+    },
+    {
+     "minute": 76,
+     "player": "Dárdai P.",
+     "team": "PAFC"
+    },
+    {
+     "minute": 89,
+     "player": "Krupa",
+     "team": "PAFC"
+    }
+   ],
+   "sent_off": []
+  }
+ },
+ "claims": [
+  {
+   "player": "Dzsudzsák Balázs",
+   "minute": 39,
+   "tag": "goal",
+   "sentence": "Gólszerző: ... Dzsudzsák (39. – 11-esből)",
+   "anchor": "event",
+   "match": "ETO 2-2 DVSC",
+   "source_name": "Dzsudzsák"
+  },
+  {
+   "player": "Kulenović Luka",
+   "minute": 33,
+   "tag": "goal",
+   "sentence": "Gólszerző: Kulenovic (33., 81.)",
+   "anchor": "record",
+   "match": "ETO 2-2 DVSC",
+   "source_name": "Kulenovic"
+  },
+  {
+   "player": "Kulenović Luka",
+   "minute": 81,
+   "tag": "goal",
+   "sentence": "Gólszerző: Kulenovic (33., 81.)",
+   "anchor": "record",
+   "match": "ETO 2-2 DVSC",
+   "source_name": "Kulenovic"
+  },
+  {
+   "player": "Kocsis Dominik",
+   "minute": 54,
+   "tag": "goal_manner",
+   "sentence": "Kocsis Dominik (jobbra) szépségdíjas találatot szerzett",
+   "anchor": "record",
+   "match": "ETO 2-2 DVSC",
+   "source_name": "Kocsis D."
+  },
+  {
+   "player": "Kata Mihály",
+   "minute": 34,
+   "tag": "goal",
+   "sentence": "Gólszerző: Nyers (28.), Kata (34.)",
+   "anchor": "event",
+   "match": "MTK 2-3 ÚJPEST",
+   "source_name": "Kata"
+  },
+  {
+   "player": "Matko Aljoša",
+   "minute": 41,
+   "tag": "goal",
+   "sentence": "Gólszerző: ... Matko (41., 83.)",
+   "anchor": "event",
+   "match": "MTK 2-3 ÚJPEST",
+   "source_name": "Matko"
+  },
+  {
+   "player": "Matko Aljoša",
+   "minute": 83,
+   "tag": "goal",
+   "sentence": "Gólszerző: ... Matko (41., 83.)",
+   "anchor": "event",
+   "match": "MTK 2-3 ÚJPEST",
+   "source_name": "Matko"
+  },
+  {
+   "player": "Amenyido Etienne",
+   "minute": 63,
+   "tag": "goal",
+   "sentence": "Gólszerző: ... Amenyido (63.)",
+   "anchor": "event",
+   "match": "MTK 2-3 ÚJPEST",
+   "source_name": "Amenyido"
+  },
+  {
+   "player": null,
+   "minute": null,
+   "tag": "match_picture",
+   "sentence": "hiába vezetett már két góllal is, 3–2-es vereséget szenvedett tőle",
+   "anchor": "article_only",
+   "match": "MTK 2-3 ÚJPEST"
+  },
+  {
+   "player": "Kvasina Marko",
+   "minute": 88,
+   "tag": "goal",
+   "sentence": "Gólszerző: ... Kvasina (88.)",
+   "anchor": "event",
+   "match": "VÁRDA 3-2 NYÍREGY",
+   "source_name": "Kvasina"
+  },
+  {
+   "player": "Manner Balázs",
+   "minute": 55,
+   "tag": "card",
+   "sentence": "Kiállítva: Manner (55.)",
+   "anchor": "event",
+   "match": "VÁRDA 3-2 NYÍREGY",
+   "source_name": "Manner"
+  },
+  {
+   "player": "Novothny Soma",
+   "minute": "90+3",
+   "tag": "goal",
+   "sentence": "Gólszerző: ... Novothny (90+3.)",
+   "anchor": "record",
+   "match": "VÁRDA 3-2 NYÍREGY",
+   "source_name": "Novothny"
+  },
+  {
+   "player": "Szalai József",
+   "minute": "45+1",
+   "tag": "goal",
+   "sentence": "Gólszerző: Silye (12.), Szalai J. (45+1., 60.)",
+   "anchor": "event",
+   "match": "PAKS 3-3 PAFC",
+   "source_name": "Szalai J."
+  },
+  {
+   "player": "Szalai József",
+   "minute": 60,
+   "tag": "goal",
+   "sentence": "Gólszerző: Silye (12.), Szalai J. (45+1., 60.)",
+   "anchor": "event",
+   "match": "PAKS 3-3 PAFC",
+   "source_name": "Szalai J."
+  },
+  {
+   "player": "Krupa",
+   "minute": 89,
+   "tag": "goal",
+   "sentence": "ill. Nagy Zs. (43.), Dárdai P. (76.), Krupa (89.)",
+   "anchor": "record",
+   "match": "PAKS 3-3 PAFC",
+   "source_name": "Krupa"
+  },
+  {
+   "player": "Németh András",
+   "minute": 61,
+   "tag": "sub",
+   "sentence": "Németh A. (Colley, 61.)",
+   "anchor": "event",
+   "match": "PAKS 3-3 PAFC",
+   "source_name": "Németh A."
+  },
+  {
+   "player": "Pető Milán",
+   "minute": null,
+   "tag": "big_miss",
+   "sentence": "mintegy 23 méterről trafálta telibe a felső lécet",
+   "anchor": "article_only",
+   "match": "PAKS 3-3 PAFC"
+  },
+  {
+   "player": "Urblík Jozef",
+   "minute": null,
+   "tag": "match_picture",
+   "sentence": "ismét Pekár István feladata volt, hogy tapadjon a Vasas legjobbjára",
+   "anchor": "article_only",
+   "match": "VASAS 2-1 HONVÉD"
+  },
+  {
+   "player": "Engedi Márk István",
+   "minute": 34,
+   "tag": "keeper_save",
+   "sentence": "Marí léphetett ki ziccerben, Engedi Márk hatalmasat védett",
+   "anchor": "article_only",
+   "match": "VASAS 2-1 HONVÉD"
+  },
+  {
+   "player": null,
+   "minute": null,
+   "tag": "milestone",
+   "sentence": "Szeptember 19-e után nyert újra bajnoki mérkőzést a Honvédot legyőző Vasas",
+   "anchor": "article_only",
+   "match": "VASAS 2-1 HONVÉD"
+  },
+  {
+   "player": "Joseph Lenny",
+   "minute": 57,
+   "tag": "goal",
+   "sentence": "Gólszerző: Joseph (57.)",
+   "anchor": "record",
+   "match": "FTC 1-0 ZTE",
+   "source_name": "Joseph"
+  }
+ ]
+}
