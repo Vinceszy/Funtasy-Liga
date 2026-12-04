@@ -594,3 +594,30 @@ PROBE: 2026-11-25 23:38 UTC | nemzetisport report content
     /labdarugo-nb-i/2026/11/noi-nb-i-a-puskas-akademia-5-1-re-nyert-a-fradi-ellen
     /labdarugo-nb-i/2026/11/noi-nb-i-kilenc-golt-szerzett-a-videoton-ellen-az-ellovas-eto-fc
     /labdarugo-nb-i/2026/11/sander-van-praet-a-ferencvaros-az-eselyes-de-gyozelembe-vetett-hittel-lepunk
+
+======================================================================
+PROBE: 2026-12-04 22:13 UTC | nemzetisport report content
+  sitemapindex: HTTP 200, 306 maps
+  maps matching 202611: 12
+    https://www.nemzetisport.hu/202607_sitemap.xml
+    https://www.nemzetisport.hu/202608_sitemap.xml
+    https://www.nemzetisport.hu/202609_sitemap.xml
+    https://www.nemzetisport.hu/202610_sitemap.xml
+    https://www.nemzetisport.hu/202611_sitemap.xml
+    https://www.nemzetisport.hu/202612_sitemap.xml
+  since 2026-11-27: 34 urls (of 173)
+  of these, report-like: 13
+  labdarugo-nb-i articles in 2026/11: 13
+    /labdarugo-nb-i/2026/11/a-kisvarda-nyerte-meg-a-szabolcsi-rangadot-moniz-vereseggel-debutalt
+    /labdarugo-nb-i/2026/11/bognar-gyorgy-igazsag-szerint-ez-az-ideny-legkonnyebb-gyozelme-lehetett-voln
+    /labdarugo-nb-i/2026/11/bombagolok-forduloja-szavazzon-az-nb-i-legszebb-mult-heti-talalatara
+    /labdarugo-nb-i/2026/11/dontetlen-a-fordulo-rangadojan-az-eto-es-a-dvsc-is-tovabbnyujtotta-veretlens
+    /labdarugo-nb-i/2026/11/dramai-hajraban-ismet-boltott-az-ujpest-a-nyiregyhaza-is-kikapott-a-futsal-n
+    /labdarugo-nb-i/2026/11/elso-a-masodik-ellen-az-eto-13-eves-szunet-utan-gyozne-le-ujra-a-lokit
+    /labdarugo-nb-i/2026/11/filipe-celikkaya-gundel-takacs-bence-vedesei-miatt-vegig-remenykedtem-a-pont
+    /labdarugo-nb-i/2026/11/jose-calderon-miert-ne-gyozhetnenk-le-ismet-a-fradit
+    /labdarugo-nb-i/2026/11/ketgolos-hatranybol-forditva-kasszirozott-harom-pontot-az-ujpest-az-mtk-vend
+    /labdarugo-nb-i/2026/11/lenny-joseph-idenybeli-elso-nb-i-es-golja-harom-pontot-ert-az-ftc-nek-a-zte-
+    /labdarugo-nb-i/2026/11/luka-kulenovic-golzapor-vagy-szoros-egy-nulla-is-lehet-ebbol
+    /labdarugo-nb-i/2026/11/potyogtak-a-golok-a-puskas-akademia-ketgolos-hatranybol-mentett-pontot-pakso
+    /labdarugo-nb-i/2026/11/szeptember-19-e-utan-nyert-ujra-bajnoki-merkozest-a-honvedot-legyozo-vasas
