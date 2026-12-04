@@ -7,93 +7,673 @@
   "Nott'm Forest - Chelsea": {
    "kickoff": "2026-11-27T20:00:00Z",
    "fotmob": "5795533",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 5,
+     "player": "Igor Jesus",
+     "assist": "assist by Daniel Muñoz with a cross",
+     "description": "Goal! Nottingham Forest 1, Chelsea 0. Igor Jesus (Nottingham Forest) right footed shot from the centre of the box to the top right corner. Assisted by Daniel Muñoz with a cross.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 51,
+     "player": "Morgan Gibbs-White",
+     "assist": null,
+     "description": "Goal! Nottingham Forest 2, Chelsea 0. Morgan Gibbs-White (Nottingham Forest) converts the penalty with a right footed shot to the bottom right corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 54,
+     "player": "Emmanuel Emegha",
+     "assist": null,
+     "description": "Goal! Nottingham Forest 2, Chelsea 1. Emmanuel Emegha (Chelsea) left footed shot from the centre of the box to the bottom right corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 73,
+     "player": "Morgan Gibbs-White",
+     "assist": "assist by Xaver Schlager with a through ball",
+     "description": "Goal! Nottingham Forest 3, Chelsea 1. Morgan Gibbs-White (Nottingham Forest) right footed shot from the centre of the box to the bottom right corner. Assisted by Xaver Schlager with a through ball.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 89,
+     "player": "Emmanuel Emegha",
+     "assist": "assist by Pedro Neto with a cross",
+     "description": "Goal! Nottingham Forest 3, Chelsea 2. Emmanuel Emegha (Chelsea) header from the centre of the box to the bottom right corner. Assisted by Pedro Neto with a cross.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Leeds - Coventry City": {
    "kickoff": "2026-11-28T15:00:00Z",
    "fotmob": "5795531",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 40,
+     "player": "Dominic Calvert-Lewin",
+     "assist": "assist by Sean Longstaff with a cross following a set piece situation",
+     "description": "Goal! Leeds United 1, Coventry City 0. Dominic Calvert-Lewin (Leeds United) header from the centre of the box to the bottom left corner. Assisted by Sean Longstaff with a cross following a set piece situation.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 45,
+     "player": "Sean Longstaff",
+     "assist": "assist by Ethan Ampadu",
+     "description": "Goal! Leeds United 2, Coventry City 0. Sean Longstaff (Leeds United) left footed shot from the centre of the box to the centre of the goal. Assisted by Ethan Ampadu.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 66,
+     "player": "Sean Longstaff",
+     "assist": "assist by Gabriel Gudmundsson",
+     "description": "Goal! Leeds United 3, Coventry City 0. Sean Longstaff (Leeds United) left footed shot from the centre of the box to the centre of the goal. Assisted by Gabriel Gudmundsson.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Man Utd - Brentford": {
    "kickoff": "2026-11-28T15:00:00Z",
    "fotmob": "5795532",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 19,
+     "player": "Callum Wilson",
+     "assist": "assist by Dango Ouattara",
+     "description": "Goal! Manchester United 0, Brentford 1. Callum Wilson (Brentford) right footed shot from the centre of the box to the centre of the goal. Assisted by Dango Ouattara.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 32,
+     "player": "Callum Wilson",
+     "assist": "assist by Dango Ouattara",
+     "description": "Goal! Manchester United 0, Brentford 2. Callum Wilson (Brentford) left footed shot from the centre of the box to the centre of the goal. Assisted by Dango Ouattara.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 82,
+     "player": "Kristoffer Ajer",
+     "assist": "assist by Dango Ouattara following a corner",
+     "description": "Goal! Manchester United 0, Brentford 3. Kristoffer Ajer (Brentford) right footed shot from very close range to the top right corner. Assisted by Dango Ouattara following a corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": "90+1",
+     "player": "Kevin Schade",
+     "assist": "assist by Michael Kayode with a through ball",
+     "description": "Goal! Manchester United 0, Brentford 4. Kevin Schade (Brentford) right footed shot from the right side of the box to the bottom left corner. Assisted by Michael Kayode with a through ball.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Ipswich Town - Aston Villa": {
    "kickoff": "2026-11-28T17:30:00Z",
    "fotmob": "5795530",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 16,
+     "player": "Alysson",
+     "assist": "assist by Johan Manzambi with a through ball",
+     "description": "Goal! Ipswich Town 0, Aston Villa 1. Alysson (Aston Villa) left footed shot from the centre of the box to the centre of the goal. Assisted by Johan Manzambi with a through ball.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 18,
+     "player": "Emersonn",
+     "assist": null,
+     "description": "Goal! Ipswich Town 1, Aston Villa 1. Emersonn (Ipswich Town) left footed shot from the centre of the box to the bottom left corner following a corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 27,
+     "player": "João Gomes",
+     "assist": "assist by Pau Torres following a corner",
+     "description": "Goal! Ipswich Town 1, Aston Villa 2. João Gomes (Aston Villa) right footed shot from the centre of the box to the bottom left corner. Assisted by Pau Torres following a corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 56,
+     "player": "Leif Davis",
+     "assist": "assist by Julio Enciso with a cross",
+     "description": "Goal! Ipswich Town 2, Aston Villa 2. Leif Davis (Ipswich Town) header from the centre of the box to the bottom left corner. Assisted by Julio Enciso with a cross.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Everton - Liverpool": {
    "kickoff": "2026-11-29T12:00:00Z",
    "fotmob": "5795528",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 5,
+     "player": "Dominik Szoboszlai",
+     "assist": "assist by Florian Wirtz",
+     "description": "Goal! Everton 0, Liverpool 1. Dominik Szoboszlai (Liverpool) right footed shot from the centre of the box to the bottom left corner. Assisted by Florian Wirtz.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 25,
+     "player": "Jeremie Frimpong",
+     "assist": null,
+     "description": "Own Goal by Jeremie Frimpong, Liverpool. Everton 1, Liverpool 1.",
+     "manner": null,
+     "situation": null,
+     "own_goal": true,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Brighton - Newcastle": {
    "kickoff": "2026-11-29T14:05:00Z",
    "fotmob": "5795526",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 8,
+     "player": "Harvey Barnes",
+     "assist": null,
+     "description": "Goal! Brighton and Hove Albion 0, Newcastle United 1. Harvey Barnes (Newcastle United) converts the penalty with a right footed shot to the bottom left corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Crystal Palace - Hull City": {
    "kickoff": "2026-11-29T14:05:00Z",
    "fotmob": "5795527",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 38,
+     "player": "Oliver McBurnie",
+     "assist": "assist by Regan Slater with a cross following a corner",
+     "description": "Goal! Crystal Palace 0, Hull City 1. Oliver McBurnie (Hull City) header from the right side of the six yard box to the bottom left corner. Assisted by Regan Slater with a cross following a corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 48,
+     "player": "Sorba Thomas",
+     "assist": null,
+     "description": "Goal! Crystal Palace 0, Hull City 2. Sorba Thomas (Hull City) right footed shot from the left side of the box to the bottom right corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 80,
+     "player": "Regan Slater",
+     "assist": "assist by Oliver McBurnie",
+     "description": "Goal! Crystal Palace 0, Hull City 3. Regan Slater (Hull City) right footed shot from outside the box to the bottom right corner. Assisted by Oliver McBurnie.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 90,
+     "player": "Jørgen Strand Larsen",
+     "assist": "assist by Quinten Timber",
+     "description": "Goal! Crystal Palace 1, Hull City 3. Jørgen Strand Larsen (Crystal Palace) right footed shot from outside the box to the bottom right corner. Assisted by Quinten Timber.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": "90+5",
+     "player": "Adam Wharton",
+     "assist": null,
+     "description": "Goal! Crystal Palace 2, Hull City 3. Adam Wharton (Crystal Palace) left footed shot from the centre of the box to the centre of the goal following a corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Fulham - Bournemouth": {
    "kickoff": "2026-11-29T14:05:00Z",
    "fotmob": "5795529",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 21,
+     "player": "Marcus Tavernier",
+     "assist": "assist by Evanilson",
+     "description": "Goal! Fulham 0, Bournemouth 1. Marcus Tavernier (Bournemouth) left footed shot from the centre of the box to the centre of the goal. Assisted by Evanilson.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 28,
+     "player": "Rodrigo Muniz",
+     "assist": null,
+     "description": "Goal! Fulham 1, Bournemouth 1. Rodrigo Muniz (Fulham) converts the penalty with a right footed shot to the centre of the goal.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 62,
+     "player": "Justin Kluivert",
+     "assist": "assist by Alex Scott",
+     "description": "Goal! Fulham 1, Bournemouth 2. Justin Kluivert (Bournemouth) right footed shot from very close range to the centre of the goal. Assisted by Alex Scott.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Sunderland - Spurs": {
    "kickoff": "2026-11-29T14:05:00Z",
    "fotmob": "5795534",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 35,
+     "player": "James Maddison",
+     "assist": "assist by Andy Robertson",
+     "description": "Goal! Sunderland 0, Tottenham Hotspur 1. James Maddison (Tottenham Hotspur) right footed shot from the left side of the six yard box to the bottom left corner. Assisted by Andy Robertson.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 70,
+     "player": "James Maddison",
+     "assist": null,
+     "description": "Goal! Sunderland 0, Tottenham Hotspur 2. James Maddison (Tottenham Hotspur) right footed shot from a difficult angle and long range on the left to the top right corner following a corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Arsenal - Man City": {
    "kickoff": "2026-11-29T16:30:00Z",
    "fotmob": "5795525",
-   "goals": [],
+   "goals": [
+    {
+     "minute": 34,
+     "player": "Erling Haaland",
+     "assist": "assist by Josko Gvardiol",
+     "description": "Goal! Arsenal 0, Manchester City 1. Erling Haaland (Manchester City) right footed shot from the centre of the box to the bottom right corner. Assisted by Josko Gvardiol.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 40,
+     "player": "Kai Havertz",
+     "assist": "assist by Mikel Merino with a headed pass",
+     "description": "Goal! Arsenal 1, Manchester City 1. Kai Havertz (Arsenal) header from very close range to the high centre of the goal. Assisted by Mikel Merino with a headed pass.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 48,
+     "player": "Enzo Fernández",
+     "assist": "assist by Ayyoub Bouaddi with a through ball following a fast break",
+     "description": "Goal! Arsenal 1, Manchester City 2. Enzo Fernández (Manchester City) right footed shot from the centre of the box to the bottom left corner. Assisted by Ayyoub Bouaddi with a through ball following a fast break.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 83,
+     "player": "Jurriën Timber",
+     "assist": null,
+     "description": "Goal! Arsenal 2, Manchester City 2. Jurriën Timber (Arsenal) with an attempt from the right side of the six yard box to the bottom right corner following a corner.Goal confirmed following VAR Review.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   }
  },
- "claims": []
+ "claims": [
+  {
+   "player": "Emegha",
+   "minute": 54,
+   "tag": "goal",
+   "sentence": "Goal! Nottingham Forest 2, Chelsea 1. Emmanuel Emegha (Chelsea) left footed shot",
+   "anchor": "event",
+   "match": "Nott'm Forest - Chelsea",
+   "club": "CHE",
+   "source_name": "Emmanuel Emegha"
+  },
+  {
+   "player": "Emegha",
+   "minute": 89,
+   "tag": "goal",
+   "sentence": "Goal! Nottingham Forest 3, Chelsea 2. Emmanuel Emegha (Chelsea) header",
+   "anchor": "event",
+   "match": "Nott'm Forest - Chelsea",
+   "club": "CHE",
+   "source_name": "Emmanuel Emegha"
+  },
+  {
+   "player": "Gibbs-White",
+   "minute": 51,
+   "tag": "goal_manner",
+   "sentence": "Morgan Gibbs-White (Nottingham Forest) converts the penalty",
+   "anchor": "event",
+   "match": "Nott'm Forest - Chelsea",
+   "club": "NFO",
+   "source_name": "Morgan Gibbs-White"
+  },
+  {
+   "player": "Gibbs-White",
+   "minute": 73,
+   "tag": "goal",
+   "sentence": "Goal! Nottingham Forest 3, Chelsea 1. Morgan Gibbs-White",
+   "anchor": "event",
+   "match": "Nott'm Forest - Chelsea",
+   "club": "NFO",
+   "source_name": "Morgan Gibbs-White"
+  },
+  {
+   "player": "Igor Jesus",
+   "minute": 5,
+   "tag": "goal",
+   "sentence": "Goal! Nottingham Forest 1, Chelsea 0. Igor Jesus",
+   "anchor": "event",
+   "match": "Nott'm Forest - Chelsea",
+   "club": "NFO",
+   "source_name": "Igor Jesus"
+  },
+  {
+   "player": "O.Dango",
+   "minute": 19,
+   "tag": "assist",
+   "sentence": "Callum Wilson (Brentford) ... Assisted by Dango Ouattara",
+   "anchor": "event",
+   "match": "Man Utd - Brentford",
+   "club": "BRE",
+   "source_name": "Dango Ouattara"
+  },
+  {
+   "player": "O.Dango",
+   "minute": 32,
+   "tag": "assist",
+   "sentence": "Callum Wilson (Brentford) ... Assisted by Dango Ouattara",
+   "anchor": "event",
+   "match": "Man Utd - Brentford",
+   "club": "BRE",
+   "source_name": "Dango Ouattara"
+  },
+  {
+   "player": "O.Dango",
+   "minute": 82,
+   "tag": "assist",
+   "sentence": "Kristoffer Ajer (Brentford) ... Assisted by Dango Ouattara following a corner",
+   "anchor": "event",
+   "match": "Man Utd - Brentford",
+   "club": "BRE",
+   "source_name": "Dango Ouattara"
+  },
+  {
+   "player": "Maguire",
+   "minute": 8,
+   "tag": "big_miss",
+   "sentence": "Harry Maguire (Manchester United) hits the bar with a header",
+   "anchor": "article_only",
+   "match": "Man Utd - Brentford",
+   "club": "MUN"
+  },
+  {
+   "player": "Szoboszlai",
+   "minute": 5,
+   "tag": "goal",
+   "sentence": "Goal! ... Dominik Szoboszlai (Liverpool)",
+   "anchor": "event",
+   "match": "Everton - Liverpool",
+   "club": "LIV",
+   "source_name": "Dominik Szoboszlai"
+  },
+  {
+   "player": "De Cuyper",
+   "minute": 63,
+   "tag": "big_miss",
+   "sentence": "Maxim De Cuyper (Brighton and Hove Albion) hits the left post",
+   "anchor": "article_only",
+   "match": "Brighton - Newcastle",
+   "club": "BHA"
+  },
+  {
+   "player": "Barnes",
+   "minute": 8,
+   "tag": "goal",
+   "sentence": "Goal! ... Harvey Barnes (Newcastle United)",
+   "anchor": "event",
+   "match": "Brighton - Newcastle",
+   "club": "NEW",
+   "source_name": "Harvey Barnes"
+  },
+  {
+   "player": "McBurnie",
+   "minute": 38,
+   "tag": "goal",
+   "sentence": "Goal! ... Oliver McBurnie (Hull City) header",
+   "anchor": "event",
+   "match": "Crystal Palace - Hull City",
+   "club": "HUL",
+   "source_name": "Oliver McBurnie"
+  },
+  {
+   "player": "Calvert-Lewin",
+   "minute": 40,
+   "tag": "goal",
+   "sentence": "Goal! Leeds United 1, Coventry City 0. Dominic Calvert-Lewin",
+   "anchor": "event",
+   "match": "Leeds - Coventry City",
+   "club": "LEE",
+   "source_name": "Dominic Calvert-Lewin"
+  },
+  {
+   "player": "Tavernier",
+   "minute": 21,
+   "tag": "goal",
+   "sentence": "Goal! ... Marcus Tavernier (Bournemouth)",
+   "anchor": "event",
+   "match": "Fulham - Bournemouth",
+   "club": "BOU",
+   "source_name": "Marcus Tavernier"
+  },
+  {
+   "player": "Muniz",
+   "minute": 28,
+   "tag": "goal",
+   "sentence": "Goal! ... Rodrigo Muniz (Fulham)",
+   "anchor": "event",
+   "match": "Fulham - Bournemouth",
+   "club": "FUL",
+   "source_name": "Rodrigo Muniz"
+  },
+  {
+   "player": "Maddison",
+   "minute": 35,
+   "tag": "goal",
+   "sentence": "Goal! ... James Maddison (Tottenham Hotspur) ... Assisted by Andy Robertson",
+   "anchor": "event",
+   "match": "Sunderland - Spurs",
+   "club": "TOT",
+   "source_name": "James Maddison"
+  },
+  {
+   "player": "Maddison",
+   "minute": 70,
+   "tag": "goal",
+   "sentence": "Goal! ... James Maddison (Tottenham Hotspur)",
+   "anchor": "event",
+   "match": "Sunderland - Spurs",
+   "club": "TOT",
+   "source_name": "James Maddison"
+  },
+  {
+   "player": "Robertson",
+   "minute": 35,
+   "tag": "assist",
+   "sentence": "Assisted by Andy Robertson",
+   "anchor": "event",
+   "match": "Sunderland - Spurs",
+   "club": "TOT",
+   "source_name": "Andy Robertson"
+  },
+  {
+   "player": "Haaland",
+   "minute": 34,
+   "tag": "goal",
+   "sentence": "Goal! ... Erling Haaland (Manchester City)",
+   "anchor": "event",
+   "match": "Arsenal - Man City",
+   "club": "MCI",
+   "source_name": "Erling Haaland"
+  },
+  {
+   "player": "Havertz",
+   "minute": 40,
+   "tag": "goal",
+   "sentence": "Goal! ... Kai Havertz (Arsenal)",
+   "anchor": "event",
+   "match": "Arsenal - Man City",
+   "club": "ARS",
+   "source_name": "Kai Havertz"
+  },
+  {
+   "player": "Enzo",
+   "minute": 48,
+   "tag": "goal",
+   "sentence": "Goal! ... Enzo Fernández (Manchester City)",
+   "anchor": "event",
+   "match": "Arsenal - Man City",
+   "club": "MCI",
+   "source_name": "Enzo Fernández"
+  },
+  {
+   "player": "J.Timber",
+   "minute": 83,
+   "tag": "goal",
+   "sentence": "Goal! ... Jurriën Timber (Arsenal)",
+   "anchor": "event",
+   "match": "Arsenal - Man City",
+   "club": "ARS",
+   "source_name": "Jurriën Timber"
+  }
+ ],
+ "source": "Premier League textstream (naplo/pl-textstream.py, futasi naplo); FotMob 401, a golblokk a textstream Goal! soraibol"
 }
