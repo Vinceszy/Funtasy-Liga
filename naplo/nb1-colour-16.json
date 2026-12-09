@@ -1,0 +1,293 @@
+{
+ "round": 16,
+ "league": "nb1",
+ "source": "nemzetisport.hu meccsbeszamolok (naplo/nso-content-probe.py, futasi naplo)",
+ "matches": {
+  "FTC 1-0 HONVÉD": {
+   "venue": "Budapest, Groupama Aréna",
+   "attendance": 6131,
+   "referee": "Kovács Imre",
+   "goals": [
+    {
+     "minute": 11,
+     "player": "Corbu",
+     "team": "FTC"
+    }
+   ],
+   "sent_off": []
+  },
+  "DVSC 2-0 VÁRDA": {
+   "venue": "Debrecen, Nagyerdei Stadion",
+   "attendance": 4127,
+   "referee": "Csonka Bence",
+   "goals": [
+    {
+     "minute": 49,
+     "player": "Boskovic",
+     "team": "DVSC"
+    },
+    {
+     "minute": 75,
+     "player": "Baldoni",
+     "team": "DVSC"
+    }
+   ],
+   "sent_off": []
+  },
+  "ÚJPEST 2-1 PAKS": {
+   "venue": "Budapest, Szusza Ferenc Stadion",
+   "attendance": 2691,
+   "referee": "Káprály Mihály",
+   "goals": [
+    {
+     "minute": "45+2",
+     "player": "Győrfi",
+     "team": "PAKS"
+    },
+    {
+     "minute": 68,
+     "player": "Stronati",
+     "team": "ÚJPEST"
+    },
+    {
+     "minute": 79,
+     "player": "Tijani",
+     "team": "ÚJPEST"
+    }
+   ],
+   "sent_off": []
+  },
+  "NYÍREGY 4-0 MTK": {
+   "venue": "Nyíregyháza, Városi Stadion",
+   "attendance": 3055,
+   "referee": "Iványi Gábor",
+   "goals": [
+    {
+     "minute": 24,
+     "player": "Antonov",
+     "team": "NYÍREGY",
+     "manner": "11-es"
+    },
+    {
+     "minute": 41,
+     "player": "Antonov",
+     "team": "NYÍREGY",
+     "manner": "11-es"
+    },
+    {
+     "minute": 60,
+     "player": "Katona B.",
+     "team": "NYÍREGY"
+    },
+    {
+     "minute": "90+1",
+     "player": "Hős",
+     "team": "NYÍREGY"
+    }
+   ],
+   "sent_off": [
+    {
+     "minute": "45+2",
+     "player": "Beriasvili",
+     "team": "MTK"
+    }
+   ]
+  },
+  "ZTE 2-2 ETO": {
+   "venue": "Zalaegerszeg, ZTE Aréna",
+   "attendance": 1479,
+   "referee": "Hanyecz Bence",
+   "goals": [
+    {
+     "minute": 16,
+     "player": "Djukanovics",
+     "team": "ETO",
+     "manner": "11-es"
+    },
+    {
+     "minute": 20,
+     "player": "Kulenovic",
+     "team": "ETO"
+    },
+    {
+     "minute": "45+2",
+     "player": "Maxsuell",
+     "team": "ZTE"
+    },
+    {
+     "minute": 78,
+     "player": "Amato",
+     "team": "ZTE"
+    }
+   ],
+   "sent_off": []
+  },
+  "PAFC 2-4 VASAS": {
+   "venue": "Felcsút, Pancho Aréna",
+   "attendance": 789,
+   "referee": "Karakó Ferenc",
+   "goals": [
+    {
+     "minute": 5,
+     "player": "Nagy Zs.",
+     "team": "PAFC"
+    },
+    {
+     "minute": 11,
+     "player": "Varga Zs.",
+     "team": "PAFC"
+    },
+    {
+     "minute": 35,
+     "player": "Barkóczi",
+     "team": "VASAS"
+    },
+    {
+     "minute": 47,
+     "player": "Barkóczi",
+     "team": "VASAS"
+    },
+    {
+     "minute": 77,
+     "player": "Pethő B.",
+     "team": "VASAS"
+    },
+    {
+     "minute": 81,
+     "player": "Iyinbor",
+     "team": "VASAS"
+    }
+   ],
+   "sent_off": []
+  },
+  "HONVÉD 0-3 FTC": {
+   "venue": "Budapest, Bozsik Aréna",
+   "attendance": 4311,
+   "referee": "Berke Balázs",
+   "goals": [
+    {
+     "minute": 3,
+     "player": "Raemaekers",
+     "team": "FTC"
+    },
+    {
+     "minute": 14,
+     "player": "Zachariassen",
+     "team": "FTC"
+    },
+    {
+     "minute": "45+1",
+     "player": "Madarász Á.",
+     "team": "FTC"
+    }
+   ],
+   "sent_off": []
+  }
+ },
+ "claims": [
+  {
+   "player": "Đukanović Viktor",
+   "minute": 16,
+   "tag": "goal",
+   "sentence": "Gólszerző: ... Djukanovics (16. – 11-esből)",
+   "anchor": "event",
+   "match": "ZTE 2-2 ETO",
+   "source_name": "Djukanovics"
+  },
+  {
+   "player": "Amato Fabricio",
+   "minute": 78,
+   "tag": "goal",
+   "sentence": "A 78. percben a nagyot küzdő és igazi csapatkapitányként futballozó Fabrizio Amato betalált",
+   "anchor": "event",
+   "match": "ZTE 2-2 ETO",
+   "source_name": "Amato"
+  },
+  {
+   "player": "Kulenović Luka",
+   "minute": 20,
+   "tag": "goal",
+   "sentence": "Gólszerző: ... Kulenovic (20.)",
+   "anchor": "record",
+   "match": "ZTE 2-2 ETO",
+   "source_name": "Kulenovic"
+  },
+  {
+   "player": "Stronati Patrizio",
+   "minute": 68,
+   "tag": "goal",
+   "sentence": "Gólszerző: Stronati (68.), Tijani (79.)",
+   "anchor": "event",
+   "match": "ÚJPEST 2-1 PAKS",
+   "source_name": "Stronati"
+  },
+  {
+   "player": "Győrfi Milán",
+   "minute": "45+2",
+   "tag": "goal",
+   "sentence": "a hosszabbításban Győrfi Milán óriási góljával",
+   "anchor": "event",
+   "match": "ÚJPEST 2-1 PAKS",
+   "source_name": "Győrfi"
+  },
+  {
+   "player": "Bošković Blaž",
+   "minute": 49,
+   "tag": "goal",
+   "sentence": "Gólszerző: Boskovic (49.), Baldoni (75.)",
+   "anchor": "event",
+   "match": "DVSC 2-0 VÁRDA",
+   "source_name": "Boskovic"
+  },
+  {
+   "player": "Osagie Iyinbor Patrick",
+   "minute": 81,
+   "tag": "goal",
+   "sentence": "Gólszerző: ... Iyinbor (81.)",
+   "anchor": "event",
+   "match": "PAFC 2-4 VASAS",
+   "source_name": "Iyinbor"
+  },
+  {
+   "player": "Urblík Jozef",
+   "minute": 35,
+   "tag": "match_picture",
+   "sentence": "a 35. percben Urblík József villant, kiválóan ugratta ki Radó Andrást",
+   "anchor": "article_only",
+   "match": "PAFC 2-4 VASAS"
+  },
+  {
+   "player": null,
+   "minute": null,
+   "tag": "match_picture",
+   "sentence": "Kétgólos hátrányból nyert a Vasas a Puskás Akadémia vendégeként",
+   "anchor": "article_only",
+   "match": "PAFC 2-4 VASAS"
+  },
+  {
+   "player": null,
+   "minute": null,
+   "tag": "match_picture",
+   "sentence": "Kétgólos előny után a döntetlennek is örülhetett az ETO Zalaegerszegen",
+   "anchor": "article_only",
+   "match": "ZTE 2-2 ETO"
+  },
+  {
+   "player": "Beriasvili",
+   "minute": "45+2",
+   "tag": "card",
+   "sentence": "Kiállítás: Beriasvili (45+2.)",
+   "anchor": "record",
+   "match": "NYÍREGY 4-0 MTK",
+   "source_name": "Beriasvili"
+  },
+  {
+   "player": null,
+   "minute": null,
+   "tag": "match_picture",
+   "sentence": "FERENCVÁROSI TC–KISPEST-HONVÉD FC 1–0, majd KISPEST-HONVÉD FC–FTC 0–3: négy napon belül másodszor",
+   "anchor": "article_only",
+   "match": "HONVÉD 0-3 FTC"
+  }
+ ]
+}
