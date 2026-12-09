@@ -639,3 +639,24 @@ PROBE: 2026-12-04 22:15 UTC | nemzetisport report content
     /labdarugo-nb-i/2026/11/lenny-joseph-idenybeli-elso-nb-i-es-golja-harom-pontot-ert-az-ftc-nek-a-zte-
     /labdarugo-nb-i/2026/11/potyogtak-a-golok-a-puskas-akademia-ketgolos-hatranybol-mentett-pontot-pakso
     /labdarugo-nb-i/2026/11/szeptember-19-e-utan-nyert-ujra-bajnoki-merkozest-a-honvedot-legyozo-vasas
+
+======================================================================
+PROBE: 2026-12-09 09:31 UTC | nemzetisport report content
+  sitemapindex: HTTP 200, 306 maps
+  maps matching 202612: 12
+    https://www.nemzetisport.hu/202607_sitemap.xml
+    https://www.nemzetisport.hu/202608_sitemap.xml
+    https://www.nemzetisport.hu/202609_sitemap.xml
+    https://www.nemzetisport.hu/202610_sitemap.xml
+    https://www.nemzetisport.hu/202611_sitemap.xml
+    https://www.nemzetisport.hu/202612_sitemap.xml
+  since 2026-12-03: 45 urls (of 55)
+  of these, report-like: 7
+  labdarugo-nb-i articles in 2026/12: 7
+    /labdarugo-nb-i/2026/12/a-honved-het-eve-nem-verte-meg-a-fradit-most-harom-napon-belul-ketszer-is-ne
+    /labdarugo-nb-i/2026/12/baratok-allnak-majd-a-golvonal-elott-de-most-nem-lesz-haverkodas
+    /labdarugo-nb-i/2026/12/corbu-korai-golja-dontott-az-ftc-egy-gollal-legyozte-a-honvedot-es-a-tabella
+    /labdarugo-nb-i/2026/12/ez-sima-volt-az-ftc-remek-elso-felidei-jatekanak-koszonhetoen-harom-gollal-n
+    /labdarugo-nb-i/2026/12/ketgolos-elony-utan-a-dontetlennek-is-orulhetett-az-eto-zalaegerszegen
+    /labdarugo-nb-i/2026/12/ketgolos-hatranybol-nyert-a-vasas-a-puskas-akademia-vendegekent
+    /labdarugo-nb-i/2026/12/tovabb-menetel-a-dvsc-csereemberek-goljaival-gyozte-le-a-kisvardat
