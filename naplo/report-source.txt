@@ -660,3 +660,22 @@ PROBE: 2026-12-09 09:31 UTC | nemzetisport report content
     /labdarugo-nb-i/2026/12/ketgolos-elony-utan-a-dontetlennek-is-orulhetett-az-eto-zalaegerszegen
     /labdarugo-nb-i/2026/12/ketgolos-hatranybol-nyert-a-vasas-a-puskas-akademia-vendegekent
     /labdarugo-nb-i/2026/12/tovabb-menetel-a-dvsc-csereemberek-goljaival-gyozte-le-a-kisvardat
+
+======================================================================
+PROBE: 2026-12-09 09:33 UTC | nemzetisport report content
+  sitemapindex: HTTP 200, 306 maps
+  maps matching 202612: 12
+    https://www.nemzetisport.hu/202607_sitemap.xml
+    https://www.nemzetisport.hu/202608_sitemap.xml
+    https://www.nemzetisport.hu/202609_sitemap.xml
+    https://www.nemzetisport.hu/202610_sitemap.xml
+    https://www.nemzetisport.hu/202611_sitemap.xml
+    https://www.nemzetisport.hu/202612_sitemap.xml
+  since 2026-12-05: 30 urls (of 55)
+  of these, report-like: 5
+  labdarugo-nb-i articles in 2026/12: 5
+    /labdarugo-nb-i/2026/12/fazekas-laszlo-emleke-elott-tiszteleg-legenda-mezevel-az-ujpest-fc
+    /labdarugo-nb-i/2026/12/fiatalok-repitettek-a-fradit-es-a-nyiregyhazat-ime-a-fordulo-valogatottja
+    /labdarugo-nb-i/2026/12/hos-volt-a-hos-az-mtk-ellen-lett-meg-moniz-elso-nyiregyhazi-sikere
+    /labdarugo-nb-i/2026/12/nb-i-ujpest-paks-8
+    /labdarugo-nb-i/2026/12/ugye-nem-gondoltad-hogy-erre-nem-gondolunk-sejtelmes-keppel-jelentkezett-az-
