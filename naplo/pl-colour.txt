@@ -132,3 +132,9 @@ TEXTSTREAM: 2026-12-09 09:32 UTC | Premier League minute-by-minute commentary, g
   matches of gameweek 14: 10
   pulselive completed matches: 40
   matches matched: 10 / 10
+
+======================================================================
+TEXTSTREAM: 2026-12-19 09:16 UTC | Premier League minute-by-minute commentary, gameweek 15
+  matches of gameweek 15: 10
+  pulselive completed matches: 40
+  matches matched: 10 / 10
