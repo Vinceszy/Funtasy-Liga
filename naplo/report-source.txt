@@ -679,3 +679,33 @@ PROBE: 2026-12-09 09:33 UTC | nemzetisport report content
     /labdarugo-nb-i/2026/12/hos-volt-a-hos-az-mtk-ellen-lett-meg-moniz-elso-nyiregyhazi-sikere
     /labdarugo-nb-i/2026/12/nb-i-ujpest-paks-8
     /labdarugo-nb-i/2026/12/ugye-nem-gondoltad-hogy-erre-nem-gondolunk-sejtelmes-keppel-jelentkezett-az-
+
+======================================================================
+PROBE: 2026-12-19 09:15 UTC | nemzetisport report content
+  sitemapindex: HTTP 200, 306 maps
+  maps matching 202612: 12
+    https://www.nemzetisport.hu/202607_sitemap.xml
+    https://www.nemzetisport.hu/202608_sitemap.xml
+    https://www.nemzetisport.hu/202609_sitemap.xml
+    https://www.nemzetisport.hu/202610_sitemap.xml
+    https://www.nemzetisport.hu/202611_sitemap.xml
+    https://www.nemzetisport.hu/202612_sitemap.xml
+  since 2026-12-12: 44 urls (of 113)
+  of these, report-like: 21
+  labdarugo-nb-i articles in 2026/12: 21
+    /labdarugo-nb-i/2026/12/a-ferencvaros-hetfo-este-akar-oszi-bajnok-is-lehet
+    /labdarugo-nb-i/2026/12/a-vasas-legyozese-anno-fiat-127-est-ert-toth-andrasnak
+    /labdarugo-nb-i/2026/12/az-ujpest-es-a-veszprem-is-kiutessel-nyert-a-futsal-nb-i-ben
+    /labdarugo-nb-i/2026/12/babo-levente-nekunk-nem-iteltek-annyi-szabadrugast-mint-a-fradinak
+    /labdarugo-nb-i/2026/12/bodonyi-bela-ma-mar-nem-focizna-tengerparton-70-eves-a-honved-korabbi-csatar
+    /labdarugo-nb-i/2026/12/borbely-balazs-ifj-lisztes-krisztiannak-hatar-a-csillagos-eg
+    /labdarugo-nb-i/2026/12/derbi-elott-kapura-lovesben-is-rangadot-viv-a-ferencvaros-es-az-ujpest
+    /labdarugo-nb-i/2026/12/dibusz-varga-radnoti-orsegvaltas-a-fradi-kapujaban
+    /labdarugo-nb-i/2026/12/felfuggesztett-zart-kapus-buntetest-kapott-a-ferencvaros
+    /labdarugo-nb-i/2026/12/gyasz-elhunyt-nagy-miklos-egykori-jatekvezeto-es-ellenor
+    /labdarugo-nb-i/2026/12/hahn-janos-40-esztendosen-utolerhetne-bode-danielt
+    /labdarugo-nb-i/2026/12/hamar-istvan-vezeto-edzo-es-jatekos-is-nezzen-a-tukorbe
+    /labdarugo-nb-i/2026/12/hiaba-matko-duplaja-a-vasas-95-perces-ongollal-pontot-mentett-az-ujpest-elle
+    /labdarugo-nb-i/2026/12/hiaba-popovics-remeklese-az-eto-fc-ket-kozephatvedgollal-megverte-a-kisvarda
+    /labdarugo-nb-i/2026/12/krevszun-es-amato-is-betalalt-a-zte-magabiztos-jatekkal-gyozte-le-a-honvedot
+    /labdarugo-nb-i/2026/12/nb-i-paks-nyiregyhaza
