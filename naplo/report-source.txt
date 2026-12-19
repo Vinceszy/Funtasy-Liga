@@ -709,3 +709,22 @@ PROBE: 2026-12-19 09:15 UTC | nemzetisport report content
     /labdarugo-nb-i/2026/12/hiaba-popovics-remeklese-az-eto-fc-ket-kozephatvedgollal-megverte-a-kisvarda
     /labdarugo-nb-i/2026/12/krevszun-es-amato-is-betalalt-a-zte-magabiztos-jatekkal-gyozte-le-a-honvedot
     /labdarugo-nb-i/2026/12/nb-i-paks-nyiregyhaza
+
+======================================================================
+PROBE: 2026-12-19 09:22 UTC | nemzetisport report content
+  sitemapindex: HTTP 200, 306 maps
+  maps matching 202612: 12
+    https://www.nemzetisport.hu/202607_sitemap.xml
+    https://www.nemzetisport.hu/202608_sitemap.xml
+    https://www.nemzetisport.hu/202609_sitemap.xml
+    https://www.nemzetisport.hu/202610_sitemap.xml
+    https://www.nemzetisport.hu/202611_sitemap.xml
+    https://www.nemzetisport.hu/202612_sitemap.xml
+  since 2026-12-12: 45 urls (of 114)
+  of these, report-like: 5
+  labdarugo-nb-i articles in 2026/12: 5
+    /labdarugo-nb-i/2026/12/borbely-balazs-ifj-lisztes-krisztiannak-hatar-a-csillagos-eg
+    /labdarugo-nb-i/2026/12/hiaba-matko-duplaja-a-vasas-95-perces-ongollal-pontot-mentett-az-ujpest-elle
+    /labdarugo-nb-i/2026/12/hiaba-popovics-remeklese-az-eto-fc-ket-kozephatvedgollal-megverte-a-kisvarda
+    /labdarugo-nb-i/2026/12/krevszun-es-amato-is-betalalt-a-zte-magabiztos-jatekkal-gyozte-le-a-honvedot
+    /labdarugo-nb-i/2026/12/nb-i-paks-nyiregyhaza
