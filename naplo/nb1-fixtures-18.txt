@@ -1,0 +1,16 @@
+NB I, round 18 (19-20 December 2026) - the real pairings
+Pairings only; kick-off times are not needed.
+
+Source 1 (nb1.hu, the MLSZ autumn schedule, read by naplo/fixtures-probe.py):
+  Nyíregyháza - Vasas
+  DVSC - Paks
+  Újpest - Ferencváros
+  Honvéd - ETO
+  Kisvárda - MTK
+  Puskás Akadémia - ZTE
+
+Source 2 (nemzetisport.hu, the round preview article read by
+naplo/nso-content-probe.py): the first five pairings agree; the excerpt ends
+before the last one. csakfoci.hu, the usual second page, was fetched in the
+same probe run but its excerpt stops before round 18. Saturday: the first
+three; Sunday: the last three.
