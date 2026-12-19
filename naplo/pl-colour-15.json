@@ -7,20 +7,74 @@
   "Fulham - Brentford": {
    "kickoff": "2026-12-12T15:00:00Z",
    "fotmob": null,
-   "goals": [],
+   "goals": [
+    {
+     "minute": 5,
+     "player": "Jaidon Anthony",
+     "assist": null,
+     "description": "Goal! Fulham 0, Brentford 1. Jaidon Anthony (Brentford) left footed shot from the centre of the box to the bottom right corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 12,
+     "player": "Keane Lewis-Potter",
+     "assist": null,
+     "description": "Goal! Fulham 0, Brentford 2. Keane Lewis-Potter (Brentford) left footed shot from the centre of the box to the centre of the goal.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Ipswich Town - Newcastle": {
    "kickoff": "2026-12-12T15:00:00Z",
    "fotmob": null,
-   "goals": [],
+   "goals": [
+    {
+     "minute": 1,
+     "player": "Matias Fernandez-Pardo",
+     "assist": "assist by Jacob Murphy with a cross",
+     "description": "Goal! Ipswich Town 0, Newcastle United 1. Matias Fernandez-Pardo (Newcastle United) right footed shot from the centre of the box to the bottom right corner. Assisted by Jacob Murphy with a cross.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 7,
+     "player": "Matias Fernandez-Pardo",
+     "assist": "assist by Jacob Murphy following a fast break",
+     "description": "Goal! Ipswich Town 0, Newcastle United 2. Matias Fernandez-Pardo (Newcastle United) right footed shot from the right side of the box to the bottom left corner. Assisted by Jacob Murphy following a fast break.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 9,
+     "player": "Dara O'Shea",
+     "assist": null,
+     "description": "Own Goal by Dara O'Shea, Ipswich Town. Ipswich Town 0, Newcastle United 3.",
+     "manner": null,
+     "situation": null,
+     "own_goal": true,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Liverpool - Leeds": {
    "kickoff": "2026-12-12T15:00:00Z",
@@ -29,71 +83,608 @@
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Man City - Chelsea": {
    "kickoff": "2026-12-12T17:30:00Z",
    "fotmob": null,
-   "goals": [],
+   "goals": [
+    {
+     "minute": 20,
+     "player": "Levi Colwill",
+     "assist": "assist by Pedro Neto following a set piece situation",
+     "description": "Goal! Manchester City 0, Chelsea 1. Levi Colwill (Chelsea) left footed shot from very close range to the centre of the goal. Assisted by Pedro Neto following a set piece situation.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 52,
+     "player": "Erling Haaland",
+     "assist": "assist by Jérémy Doku",
+     "description": "Goal! Manchester City 1, Chelsea 1. Erling Haaland (Manchester City) left footed shot from the centre of the box to the bottom left corner. Assisted by Jérémy Doku.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 62,
+     "player": "Iliman Ndiaye",
+     "assist": "assist by Elliot Anderson following a corner",
+     "description": "Goal! Manchester City 2, Chelsea 1. Iliman Ndiaye (Manchester City) right footed shot from very close range to the centre of the goal. Assisted by Elliot Anderson following a corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 75,
+     "player": "Morgan Rogers",
+     "assist": "assist by Pedro Neto with a cross following a corner",
+     "description": "Goal! Manchester City 2, Chelsea 2. Morgan Rogers (Chelsea) header from the right side of the six yard box to the bottom left corner. Assisted by Pedro Neto with a cross following a corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 78,
+     "player": "Cole Palmer",
+     "assist": null,
+     "description": "Goal! Manchester City 2, Chelsea 3. Cole Palmer (Chelsea) left footed shot from the centre of the box to the bottom left corner.Goal awarded following VAR Review.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 84,
+     "player": "Levi Colwill",
+     "assist": null,
+     "description": "Own Goal by Levi Colwill, Chelsea. Manchester City 3, Chelsea 3.Goal confirmed following VAR Review.",
+     "manner": null,
+     "situation": null,
+     "own_goal": true,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Arsenal - Bournemouth": {
    "kickoff": "2026-12-13T14:00:00Z",
    "fotmob": null,
-   "goals": [],
+   "goals": [
+    {
+     "minute": 9,
+     "player": "Kai Havertz",
+     "assist": null,
+     "description": "Goal! Arsenal 1, Bournemouth 0. Kai Havertz (Arsenal) converts the penalty with a left footed shot to the bottom left corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 32,
+     "player": "James Hill",
+     "assist": "assist by Justin Kluivert with a cross following a set piece situation",
+     "description": "Goal! Arsenal 1, Bournemouth 1. James Hill (Bournemouth) header from the centre of the box to the bottom right corner. Assisted by Justin Kluivert with a cross following a set piece situation.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 52,
+     "player": "Martin Ødegaard",
+     "assist": null,
+     "description": "Goal! Arsenal 2, Bournemouth 1. Martin Ødegaard (Arsenal) converts the penalty with a left footed shot to the bottom left corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 56,
+     "player": "Bruno Guimarães",
+     "assist": null,
+     "description": "Goal! Arsenal 3, Bournemouth 1. Bruno Guimarães (Arsenal) right footed shot from very close range to the centre of the goal.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 75,
+     "player": "Martin Ødegaard",
+     "assist": "assist by Christos Tzolis",
+     "description": "Goal! Arsenal 4, Bournemouth 1. Martin Ødegaard (Arsenal) left footed shot from the centre of the box to the bottom left corner. Assisted by Christos Tzolis.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Brighton - Everton": {
    "kickoff": "2026-12-13T14:00:00Z",
    "fotmob": null,
-   "goals": [],
+   "goals": [
+    {
+     "minute": 21,
+     "player": "Pascal Groß",
+     "assist": "assist by Diego Gómez with a headed pass following a set piece situation.Goal confirmed following VAR Review",
+     "description": "Goal! Brighton and Hove Albion 1, Everton 0. Pascal Groß (Brighton and Hove Albion) with an attempt from very close range to the centre of the goal. Assisted by Diego Gómez with a headed pass following a set piece situation.Goal confirmed following VAR Review.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 61,
+     "player": "Charalampos Kostoulas",
+     "assist": "assist by Diego Gómez following a fast break",
+     "description": "Goal! Brighton and Hove Albion 2, Everton 0. Charalampos Kostoulas (Brighton and Hove Albion) right footed shot from the centre of the box to the high centre of the goal. Assisted by Diego Gómez following a fast break.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 72,
+     "player": "Tyler Dibling",
+     "assist": "assist by Merlin Röhl",
+     "description": "Goal! Brighton and Hove Albion 2, Everton 1. Tyler Dibling (Everton) left footed shot from the right side of the box to the high centre of the goal. Assisted by Merlin Röhl.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Sunderland - Nott'm Forest": {
    "kickoff": "2026-12-13T14:00:00Z",
    "fotmob": null,
-   "goals": [],
+   "goals": [
+    {
+     "minute": 4,
+     "player": "Wilson Isidor",
+     "assist": "assist by Trai Hume with a cross following a fast break",
+     "description": "Goal! Sunderland 1, Nottingham Forest 0. Wilson Isidor (Sunderland) right footed shot from very close range to the top left corner. Assisted by Trai Hume with a cross following a fast break.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": "45+2",
+     "player": "Dan Ndoye",
+     "assist": null,
+     "description": "Goal! Sunderland 1, Nottingham Forest 1. Dan Ndoye (Nottingham Forest) right footed shot from very close range to the high centre of the goal.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 52,
+     "player": "Liam Delap",
+     "assist": "assist by Dan Ndoye",
+     "description": "Goal! Sunderland 1, Nottingham Forest 2. Liam Delap (Nottingham Forest) right footed shot from very close range to the high centre of the goal. Assisted by Dan Ndoye.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 61,
+     "player": "Luke O'Nien",
+     "assist": "assist by Nordi Mukiele",
+     "description": "Goal! Sunderland 2, Nottingham Forest 2. Luke O'Nien (Sunderland) right footed shot from very close range to the bottom right corner. Assisted by Nordi Mukiele.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Coventry City - Aston Villa": {
    "kickoff": "2026-12-13T16:30:00Z",
    "fotmob": null,
-   "goals": [],
+   "goals": [
+    {
+     "minute": 13,
+     "player": "Nicolas Jackson",
+     "assist": "assist by John McGinn with a through ball",
+     "description": "Goal! Coventry City 0, Aston Villa 1. Nicolas Jackson (Aston Villa) right footed shot from outside the box to the bottom left corner. Assisted by John McGinn with a through ball.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 18,
+     "player": "Johan Manzambi",
+     "assist": null,
+     "description": "Goal! Coventry City 0, Aston Villa 2. Johan Manzambi (Aston Villa) right footed shot from the right side of the box to the bottom left corner following a corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 49,
+     "player": "Nicolas Jackson",
+     "assist": "assist by Johan Manzambi",
+     "description": "Goal! Coventry City 0, Aston Villa 3. Nicolas Jackson (Aston Villa) right footed shot from very close range to the bottom right corner. Assisted by Johan Manzambi.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 78,
+     "player": "Alysson",
+     "assist": null,
+     "description": "Goal! Coventry City 0, Aston Villa 4. Alysson (Aston Villa) left footed shot from the centre of the box to the centre of the goal following a fast break.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 80,
+     "player": "Alysson",
+     "assist": null,
+     "description": "Goal! Coventry City 0, Aston Villa 5. Alysson (Aston Villa) left footed shot from the right side of the box to the bottom left corner.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 89,
+     "player": "Nicolas Jackson",
+     "assist": "assist by Emiliano Buendía",
+     "description": "Goal! Coventry City 0, Aston Villa 6. Nicolas Jackson (Aston Villa) left footed shot from very close range to the centre of the goal. Assisted by Emiliano Buendía.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Crystal Palace - Man Utd": {
    "kickoff": "2026-12-13T19:00:00Z",
    "fotmob": null,
-   "goals": [],
+   "goals": [
+    {
+     "minute": 35,
+     "player": "Jean-Philippe Mateta",
+     "assist": "assist by Darío Osorio following a fast break",
+     "description": "Goal! Crystal Palace 1, Manchester United 0. Jean-Philippe Mateta (Crystal Palace) left footed shot from very close range to the centre of the goal. Assisted by Darío Osorio following a fast break.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 59,
+     "player": "Jean-Philippe Mateta",
+     "assist": "assist by Darío Osorio",
+     "description": "Goal! Crystal Palace 2, Manchester United 0. Jean-Philippe Mateta (Crystal Palace) right footed shot from the centre of the box to the centre of the goal. Assisted by Darío Osorio.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    },
+    {
+     "minute": 81,
+     "player": "Bryan Mbeumo",
+     "assist": "assist by Marcus Rashford",
+     "description": "Goal! Crystal Palace 2, Manchester United 1. Bryan Mbeumo (Manchester United) right footed shot from very close range to the bottom left corner. Assisted by Marcus Rashford.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   },
   "Hull City - Spurs": {
    "kickoff": "2026-12-14T20:00:00Z",
    "fotmob": null,
-   "goals": [],
+   "goals": [
+    {
+     "minute": 10,
+     "player": "Antonín Kinsky",
+     "assist": null,
+     "description": "Own Goal by Antonín Kinsky, Tottenham Hotspur. Hull City 1, Tottenham Hotspur 0.",
+     "manner": null,
+     "situation": null,
+     "own_goal": true,
+     "xG": null
+    },
+    {
+     "minute": 21,
+     "player": "Oliver McBurnie",
+     "assist": null,
+     "description": "Goal! Hull City 2, Tottenham Hotspur 0. Oliver McBurnie (Hull City) converts the penalty with a right footed shot to the centre of the goal.",
+     "manner": null,
+     "situation": null,
+     "own_goal": false,
+     "xG": null
+    }
+   ],
    "var": [],
    "big_chances_missed": [],
    "saves_by_keeper": {},
-   "shots": 0
+   "shots": 0,
+   "goals_source": "pulselive textstream (FotMob HTTP 401)"
   }
  },
- "claims": []
+ "claims": [
+  {
+   "player": "Ødegaard",
+   "minute": 52,
+   "tag": "goal",
+   "sentence": "Goal! ... Martin Ødegaard (Arsenal)",
+   "anchor": "event",
+   "match": "Arsenal - Bournemouth",
+   "club": "ARS",
+   "source_name": "Martin Ødegaard"
+  },
+  {
+   "player": "Ødegaard",
+   "minute": 75,
+   "tag": "goal",
+   "sentence": "Goal! ... Martin Ødegaard (Arsenal) ... Assisted by Christos Tzolis",
+   "anchor": "event",
+   "match": "Arsenal - Bournemouth",
+   "club": "ARS",
+   "source_name": "Martin Ødegaard"
+  },
+  {
+   "player": "Havertz",
+   "minute": 9,
+   "tag": "goal",
+   "sentence": "Goal! ... Kai Havertz (Arsenal)",
+   "anchor": "event",
+   "match": "Arsenal - Bournemouth",
+   "club": "ARS",
+   "source_name": "Kai Havertz"
+  },
+  {
+   "player": "Hill",
+   "minute": 32,
+   "tag": "goal",
+   "sentence": "Goal! ... James Hill (Bournemouth)",
+   "anchor": "event",
+   "match": "Arsenal - Bournemouth",
+   "club": "BOU",
+   "source_name": "James Hill"
+  },
+  {
+   "player": "Lewis-Potter",
+   "minute": 12,
+   "tag": "goal",
+   "sentence": "Goal! ... Keane Lewis-Potter (Brentford)",
+   "anchor": "event",
+   "match": "Fulham - Brentford",
+   "club": "BRE",
+   "source_name": "Keane Lewis-Potter"
+  },
+  {
+   "player": "Fernandez-Pardo",
+   "minute": 1,
+   "tag": "goal",
+   "sentence": "Goal! ... Matias Fernandez-Pardo (Newcastle United)",
+   "anchor": "event",
+   "match": "Ipswich Town - Newcastle",
+   "club": "NEW",
+   "source_name": "Matias Fernandez-Pardo"
+  },
+  {
+   "player": "Fernandez-Pardo",
+   "minute": 7,
+   "tag": "goal",
+   "sentence": "Goal! ... Matias Fernandez-Pardo (Newcastle United)",
+   "anchor": "event",
+   "match": "Ipswich Town - Newcastle",
+   "club": "NEW",
+   "source_name": "Matias Fernandez-Pardo"
+  },
+  {
+   "player": "N.Jackson",
+   "minute": 13,
+   "tag": "goal",
+   "sentence": "Goal! ... Nicolas Jackson (Aston Villa)",
+   "anchor": "event",
+   "match": "Coventry City - Aston Villa",
+   "club": "AVL",
+   "source_name": "Nicolas Jackson"
+  },
+  {
+   "player": "N.Jackson",
+   "minute": 49,
+   "tag": "goal",
+   "sentence": "Goal! ... Nicolas Jackson (Aston Villa)",
+   "anchor": "event",
+   "match": "Coventry City - Aston Villa",
+   "club": "AVL",
+   "source_name": "Nicolas Jackson"
+  },
+  {
+   "player": "N.Jackson",
+   "minute": 89,
+   "tag": "goal",
+   "sentence": "Goal! ... Nicolas Jackson (Aston Villa)",
+   "anchor": "event",
+   "match": "Coventry City - Aston Villa",
+   "club": "AVL",
+   "source_name": "Nicolas Jackson"
+  },
+  {
+   "player": "Manzambi",
+   "minute": 18,
+   "tag": "goal",
+   "sentence": "Goal! ... Johan Manzambi (Aston Villa)",
+   "anchor": "event",
+   "match": "Coventry City - Aston Villa",
+   "club": "AVL",
+   "source_name": "Johan Manzambi"
+  },
+  {
+   "player": "Delap",
+   "minute": 52,
+   "tag": "goal",
+   "sentence": "Goal! ... Liam Delap (Nottingham Forest)",
+   "anchor": "event",
+   "match": "Sunderland - Nott'm Forest",
+   "club": "NFO",
+   "source_name": "Liam Delap"
+  },
+  {
+   "player": "Isidor",
+   "minute": 4,
+   "tag": "goal",
+   "sentence": "Goal! ... Wilson Isidor (Sunderland)",
+   "anchor": "event",
+   "match": "Sunderland - Nott'm Forest",
+   "club": "SUN",
+   "source_name": "Wilson Isidor"
+  },
+  {
+   "player": "Groß",
+   "minute": 21,
+   "tag": "goal",
+   "sentence": "Goal! ... Pascal Groß (Brighton and Hove Albion) ... Goal confirmed following VAR Review",
+   "anchor": "event",
+   "match": "Brighton - Everton",
+   "club": "BHA",
+   "source_name": "Pascal Groß"
+  },
+  {
+   "player": "Kostoulas",
+   "minute": 61,
+   "tag": "goal",
+   "sentence": "Goal! ... Charalampos Kostoulas (Brighton and Hove Albion)",
+   "anchor": "event",
+   "match": "Brighton - Everton",
+   "club": "BHA",
+   "source_name": "Charalampos Kostoulas"
+  },
+  {
+   "player": "Gomez",
+   "minute": 21,
+   "tag": "assist",
+   "sentence": "Assisted by Diego Gómez with a headed pass",
+   "anchor": "event",
+   "match": "Brighton - Everton",
+   "club": "BHA",
+   "source_name": "Diego Gómez"
+  },
+  {
+   "player": "Gomez",
+   "minute": 61,
+   "tag": "assist",
+   "sentence": "Assisted by Diego Gómez following a fast break",
+   "anchor": "event",
+   "match": "Brighton - Everton",
+   "club": "BHA",
+   "source_name": "Diego Gómez"
+  },
+  {
+   "player": "Colwill",
+   "minute": 20,
+   "tag": "goal",
+   "sentence": "Goal! ... Levi Colwill (Chelsea)",
+   "anchor": "event",
+   "match": "Man City - Chelsea",
+   "club": "CHE",
+   "source_name": "Levi Colwill"
+  },
+  {
+   "player": "Colwill",
+   "minute": 84,
+   "tag": "goal",
+   "sentence": "Own Goal by Levi Colwill, Chelsea",
+   "anchor": "event",
+   "match": "Man City - Chelsea",
+   "club": "CHE",
+   "source_name": "Levi Colwill"
+  },
+  {
+   "player": "Palmer",
+   "minute": 78,
+   "tag": "goal",
+   "sentence": "Goal! ... Cole Palmer (Chelsea)",
+   "anchor": "event",
+   "match": "Man City - Chelsea",
+   "club": "CHE",
+   "source_name": "Cole Palmer"
+  },
+  {
+   "player": "Mateta",
+   "minute": 35,
+   "tag": "goal",
+   "sentence": "Goal! ... Jean-Philippe Mateta (Crystal Palace)",
+   "anchor": "event",
+   "match": "Crystal Palace - Man Utd",
+   "club": "CRY",
+   "source_name": "Jean-Philippe Mateta"
+  },
+  {
+   "player": "Mateta",
+   "minute": 59,
+   "tag": "goal",
+   "sentence": "Goal! ... Jean-Philippe Mateta (Crystal Palace)",
+   "anchor": "event",
+   "match": "Crystal Palace - Man Utd",
+   "club": "CRY",
+   "source_name": "Jean-Philippe Mateta"
+  },
+  {
+   "player": "McBurnie",
+   "minute": 21,
+   "tag": "goal",
+   "sentence": "Goal! ... Oliver McBurnie (Hull City)",
+   "anchor": "event",
+   "match": "Hull City - Spurs",
+   "club": "HUL",
+   "source_name": "Oliver McBurnie"
+  }
+ ],
+ "source": "Premier League textstream (naplo/pl-textstream.py, futasi naplo); FotMob 401, a golblokk a textstream Goal! soraibol"
 }

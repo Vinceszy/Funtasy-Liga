@@ -1,0 +1,229 @@
+{
+ "round": 17,
+ "league": "nb1",
+ "source": "nemzetisport.hu meccsbeszamolok (naplo/nso-content-probe.py, futasi naplo); MTK-DVSC es FTC-PAFC beszamoloja nem jott le",
+ "matches": {
+  "PAKS 2-1 NYÍREGY": {
+   "venue": "Paks, Paksi FC Stadion",
+   "attendance": 1995,
+   "referee": "Kovács Imre",
+   "goals": [
+    {
+     "minute": 19,
+     "player": "Hahn",
+     "team": "PAKS"
+    },
+    {
+     "minute": 40,
+     "player": "Hős",
+     "team": "NYÍREGY"
+    },
+    {
+     "minute": 74,
+     "player": "Gyurkits",
+     "team": "PAKS",
+     "manner": "11-es"
+    }
+   ],
+   "sent_off": [
+    {
+     "minute": 42,
+     "player": "Horváth K.",
+     "team": "PAKS"
+    }
+   ]
+  },
+  "ETO 2-0 VÁRDA": {
+   "venue": "Győr, ETO Stadion",
+   "attendance": 4068,
+   "referee": "Bogár Gergő",
+   "goals": [
+    {
+     "minute": 3,
+     "player": "L. Balogun",
+     "team": "ETO"
+    },
+    {
+     "minute": 71,
+     "player": "Urblík N.",
+     "team": "ETO"
+    }
+   ],
+   "sent_off": []
+  },
+  "VASAS 3-3 ÚJPEST": {
+   "venue": "Budapest, Illovszky Rudolf Stadion",
+   "attendance": 3246,
+   "referee": "Csonka Bence",
+   "goals": [
+    {
+     "minute": 20,
+     "player": "Matko",
+     "team": "ÚJPEST"
+    },
+    {
+     "minute": 22,
+     "player": "Matko",
+     "team": "ÚJPEST"
+    },
+    {
+     "minute": 47,
+     "player": "Tijani",
+     "team": "ÚJPEST"
+    },
+    {
+     "minute": 50,
+     "player": "Rab",
+     "team": "VASAS"
+    },
+    {
+     "minute": 82,
+     "player": "Pálinkás",
+     "team": "VASAS"
+    },
+    {
+     "minute": "90+5",
+     "player": "Heitor",
+     "team": "VASAS",
+     "manner": "öngól"
+    }
+   ],
+   "sent_off": []
+  },
+  "ZTE 2-0 HONVÉD": {
+   "venue": "Zalaegerszeg, ZTE Aréna",
+   "attendance": 1832,
+   "referee": "Zimmermann Márió",
+   "goals": [
+    {
+     "minute": 38,
+     "player": "Krevszun",
+     "team": "ZTE"
+    },
+    {
+     "minute": 58,
+     "player": "Amato",
+     "team": "ZTE"
+    }
+   ],
+   "sent_off": []
+  },
+  "MTK 1-2 DVSC": {
+   "venue": null,
+   "attendance": null,
+   "referee": null,
+   "goals": [],
+   "sent_off": [],
+   "note": "no report fetched"
+  },
+  "FTC 1-0 PAFC": {
+   "venue": null,
+   "attendance": null,
+   "referee": null,
+   "goals": [],
+   "sent_off": [],
+   "note": "no report fetched"
+  }
+ },
+ "claims": [
+  {
+   "player": "Urblík Norbert",
+   "minute": 71,
+   "tag": "goal",
+   "sentence": "Gólszerző: L. Balogun (3.), Urblík N. (71.)",
+   "anchor": "event",
+   "match": "ETO 2-0 VÁRDA",
+   "source_name": "Urblík N."
+  },
+  {
+   "player": "Popovych Illia",
+   "minute": null,
+   "tag": "keeper_save",
+   "sentence": "Hiába Popovics remeklése, az ETO FC két középhátvédgóllal megverte a Kisvárdát",
+   "anchor": "article_only",
+   "match": "ETO 2-0 VÁRDA",
+   "source_name": "Popovics"
+  },
+  {
+   "player": "Matko Aljoša",
+   "minute": 20,
+   "tag": "goal",
+   "sentence": "Gólszerzők: ... ill. Matko (20., 22.), Tijani (47.)",
+   "anchor": "event",
+   "match": "VASAS 3-3 ÚJPEST",
+   "source_name": "Matko"
+  },
+  {
+   "player": "Matko Aljoša",
+   "minute": 22,
+   "tag": "goal",
+   "sentence": "Gólszerzők: ... ill. Matko (20., 22.), Tijani (47.)",
+   "anchor": "event",
+   "match": "VASAS 3-3 ÚJPEST",
+   "source_name": "Matko"
+  },
+  {
+   "player": "Marinho dos Santos Heitor",
+   "minute": "90+5",
+   "tag": "match_picture",
+   "sentence": "a Vasas 95 perces öngóllal pontot mentett az Újpest ellen",
+   "anchor": "article_only",
+   "match": "VASAS 3-3 ÚJPEST",
+   "source_name": "Heitor"
+  },
+  {
+   "player": "Amenyido Etienne",
+   "minute": 73,
+   "tag": "sub",
+   "sentence": "Horváth K. (Amenyido, 73.)",
+   "anchor": "event",
+   "match": "VASAS 3-3 ÚJPEST",
+   "source_name": "Amenyido"
+  },
+  {
+   "player": "Krevsun Danylo",
+   "minute": 38,
+   "tag": "goal",
+   "sentence": "Gólszerző: Krevszun (38.), Amato (58.)",
+   "anchor": "event",
+   "match": "ZTE 2-0 HONVÉD",
+   "source_name": "Krevszun"
+  },
+  {
+   "player": "Amato Fabricio",
+   "minute": 58,
+   "tag": "goal",
+   "sentence": "Gólszerző: Krevszun (38.), Amato (58.)",
+   "anchor": "event",
+   "match": "ZTE 2-0 HONVÉD",
+   "source_name": "Amato"
+  },
+  {
+   "player": "Szalai József",
+   "minute": 45,
+   "tag": "sub",
+   "sentence": "Szalai J. (Gyurkits, a szünetben)",
+   "anchor": "event",
+   "match": "PAKS 2-1 NYÍREGY",
+   "source_name": "Szalai J."
+  },
+  {
+   "player": "Gyurkits",
+   "minute": 74,
+   "tag": "goal",
+   "sentence": "Gyurkits (74. – 11-esből)",
+   "anchor": "record",
+   "match": "PAKS 2-1 NYÍREGY",
+   "source_name": "Gyurkits"
+  },
+  {
+   "player": "Kvasina Marko",
+   "minute": 64,
+   "tag": "sub",
+   "sentence": "Zikovic (Kvasina, 64.)",
+   "anchor": "event",
+   "match": "PAKS 2-1 NYÍREGY",
+   "source_name": "Kvasina"
+  }
+ ]
+}
